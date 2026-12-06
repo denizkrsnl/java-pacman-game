@@ -29,3 +29,7 @@ A Pac-Man inspired game that I developed as a university project using Java and 
 ## About
 
 I developed this project to improve my Java programming skills and learn more about GUI development, multithreading and game logic.
+
+## Gameplay
+
+![Gameplay Screenshot](gameplay.png)
